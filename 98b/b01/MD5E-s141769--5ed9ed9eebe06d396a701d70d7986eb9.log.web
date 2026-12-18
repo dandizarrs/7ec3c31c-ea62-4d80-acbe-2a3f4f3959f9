@@ -1,0 +1,4 @@
+1797552581s 1 https://dandiarchive.s3.amazonaws.com/zarr/7ec3c31c-ea62-4d80-acbe-2a3f4f3959f9/prd/bof_time/c/1?versionId=yRASUUSrKigJqKwdZyTS7_ryYmTXmpYr
+1797552581s 1 https://api.dandiarchive.org/api/zarr/7ec3c31c-ea62-4d80-acbe-2a3f4f3959f9/files?prefix=prd%2Fbof_time%2Fc%2F1&download=true
+1797552581s 1 https://dandiarchive.s3.amazonaws.com/zarr/7ec3c31c-ea62-4d80-acbe-2a3f4f3959f9/prd/eof_time/c/1?versionId=DdPcBA8BYDlVE1WLyggBnGCknp8RiFSD
+1797552581s 1 https://api.dandiarchive.org/api/zarr/7ec3c31c-ea62-4d80-acbe-2a3f4f3959f9/files?prefix=prd%2Feof_time%2Fc%2F1&download=true
